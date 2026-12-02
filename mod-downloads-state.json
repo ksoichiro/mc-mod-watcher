@@ -1,7 +1,7 @@
 {
   "curseforge": {
     "Just Brightness": {
-      "downloads": 4511,
+      "downloads": 4530,
       "url": "https://www.curseforge.com/minecraft/mc-mods/just-brightness"
     },
     "Color Challenge": {
@@ -9,90 +9,90 @@
       "url": "https://www.curseforge.com/minecraft/mc-mods/color-challenge"
     },
     "Miner's Market": {
-      "downloads": 1848,
+      "downloads": 1850,
       "url": "https://www.curseforge.com/minecraft/mc-mods/miners-market"
     },
     "Weathered Wells": {
-      "downloads": 3501,
+      "downloads": 3502,
       "url": "https://www.curseforge.com/minecraft/mc-mods/weathered-wells"
     },
     "Farmer's Miracle": {
-      "downloads": 2637,
+      "downloads": 2638,
       "url": "https://www.curseforge.com/minecraft/mc-mods/farmers-miracle"
     },
+    "Just Block Shapes": {
+      "downloads": 8108,
+      "url": "https://www.curseforge.com/minecraft/mc-mods/just-block-shapes"
+    },
     "Hunter's Market": {
-      "downloads": 1476,
+      "downloads": 1477,
       "url": "https://www.curseforge.com/minecraft/mc-mods/hunters-market"
     },
     "Fancy Ice Cream": {
-      "downloads": 29091,
+      "downloads": 29120,
       "url": "https://www.curseforge.com/minecraft/mc-mods/fancy-ice-cream"
     },
-    "Just Block Shapes": {
-      "downloads": 7891,
-      "url": "https://www.curseforge.com/minecraft/mc-mods/just-block-shapes"
-    },
     "Castle Shift": {
-      "downloads": 70570,
+      "downloads": 70691,
       "url": "https://www.curseforge.com/minecraft/mc-mods/castle-shift"
     },
     "Just Coordinates": {
-      "downloads": 96243,
+      "downloads": 96387,
       "url": "https://www.curseforge.com/minecraft/mc-mods/just-coordinates"
     },
     "Beginner's Delight": {
-      "downloads": 236527,
+      "downloads": 236691,
       "url": "https://www.curseforge.com/minecraft/mc-mods/beginners-delight"
     },
     "Chrono Dawn": {
-      "downloads": 468809,
+      "downloads": 470986,
       "url": "https://www.curseforge.com/minecraft/mc-mods/chrono-dawn"
     }
   },
   "modrinth": {
+    "Just Coordinates": {
+      "downloads": 64634,
+      "url": "https://modrinth.com/mod/just-coordinates"
+    },
     "Castle Shift": {
-      "downloads": 13151,
+      "downloads": 13185,
       "url": "https://modrinth.com/mod/castle-shift"
+    },
+    "FancyIceCream": {
+      "downloads": 3298,
+      "url": "https://modrinth.com/mod/fancyicecream"
+    },
+    "Just Block Shapes": {
+      "downloads": 3923,
+      "url": "https://modrinth.com/mod/just-block-shapes"
+    },
+    "Farmer's Miracle": {
+      "downloads": 1820,
+      "url": "https://modrinth.com/mod/farmers-miracle"
     },
     "Color Challenge": {
       "downloads": 663,
       "url": "https://modrinth.com/mod/color-challenge"
     },
-    "Weathered Wells": {
-      "downloads": 1630,
-      "url": "https://modrinth.com/mod/weathered-wells"
-    },
-    "Just Coordinates": {
-      "downloads": 64442,
-      "url": "https://modrinth.com/mod/just-coordinates"
-    },
-    "FancyIceCream": {
-      "downloads": 3288,
-      "url": "https://modrinth.com/mod/fancyicecream"
+    "Chrono Dawn": {
+      "downloads": 18995,
+      "url": "https://modrinth.com/mod/chrono-dawn"
     },
     "Beginner's Delight": {
-      "downloads": 27981,
+      "downloads": 28111,
       "url": "https://modrinth.com/mod/beginners-delight"
-    },
-    "Just Block Shapes": {
-      "downloads": 3861,
-      "url": "https://modrinth.com/mod/just-block-shapes"
-    },
-    "Chrono Dawn": {
-      "downloads": 18944,
-      "url": "https://modrinth.com/mod/chrono-dawn"
     },
     "Miner's Market": {
       "downloads": 1357,
       "url": "https://modrinth.com/mod/miners-market"
     },
     "Hunter's Market": {
-      "downloads": 931,
+      "downloads": 933,
       "url": "https://modrinth.com/mod/hunters-market"
     },
-    "Farmer's Miracle": {
-      "downloads": 1820,
-      "url": "https://modrinth.com/mod/farmers-miracle"
+    "Weathered Wells": {
+      "downloads": 1631,
+      "url": "https://modrinth.com/mod/weathered-wells"
     }
   }
 }
