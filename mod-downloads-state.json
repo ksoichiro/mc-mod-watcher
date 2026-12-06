@@ -1,7 +1,7 @@
 {
   "curseforge": {
     "Just Brightness": {
-      "downloads": 4665,
+      "downloads": 4713,
       "url": "https://www.curseforge.com/minecraft/mc-mods/just-brightness"
     },
     "Color Challenge": {
@@ -9,90 +9,90 @@
       "url": "https://www.curseforge.com/minecraft/mc-mods/color-challenge"
     },
     "Miner's Market": {
-      "downloads": 1885,
+      "downloads": 1889,
       "url": "https://www.curseforge.com/minecraft/mc-mods/miners-market"
     },
     "Weathered Wells": {
-      "downloads": 3516,
+      "downloads": 3520,
       "url": "https://www.curseforge.com/minecraft/mc-mods/weathered-wells"
     },
     "Farmer's Miracle": {
-      "downloads": 2648,
+      "downloads": 2652,
       "url": "https://www.curseforge.com/minecraft/mc-mods/farmers-miracle"
     },
     "Just Block Shapes": {
-      "downloads": 8277,
+      "downloads": 8288,
       "url": "https://www.curseforge.com/minecraft/mc-mods/just-block-shapes"
     },
     "Hunter's Market": {
-      "downloads": 1479,
+      "downloads": 1480,
       "url": "https://www.curseforge.com/minecraft/mc-mods/hunters-market"
     },
     "Fancy Ice Cream": {
-      "downloads": 29195,
+      "downloads": 29239,
       "url": "https://www.curseforge.com/minecraft/mc-mods/fancy-ice-cream"
     },
     "Castle Shift": {
-      "downloads": 71131,
+      "downloads": 71405,
       "url": "https://www.curseforge.com/minecraft/mc-mods/castle-shift"
     },
     "Just Coordinates": {
-      "downloads": 96992,
+      "downloads": 97249,
       "url": "https://www.curseforge.com/minecraft/mc-mods/just-coordinates"
     },
     "Beginner's Delight": {
-      "downloads": 237205,
+      "downloads": 237436,
       "url": "https://www.curseforge.com/minecraft/mc-mods/beginners-delight"
     },
     "Chrono Dawn": {
-      "downloads": 479875,
+      "downloads": 483697,
       "url": "https://www.curseforge.com/minecraft/mc-mods/chrono-dawn"
     }
   },
   "modrinth": {
-    "FancyIceCream": {
-      "downloads": 3332,
-      "url": "https://modrinth.com/mod/fancyicecream"
-    },
-    "Beginner's Delight": {
-      "downloads": 28533,
-      "url": "https://modrinth.com/mod/beginners-delight"
-    },
-    "Miner's Market": {
-      "downloads": 1419,
-      "url": "https://modrinth.com/mod/miners-market"
-    },
-    "Weathered Wells": {
-      "downloads": 1635,
-      "url": "https://modrinth.com/mod/weathered-wells"
-    },
-    "Just Coordinates": {
-      "downloads": 65380,
-      "url": "https://modrinth.com/mod/just-coordinates"
+    "Just Block Shapes": {
+      "downloads": 4057,
+      "url": "https://modrinth.com/mod/just-block-shapes"
     },
     "Hunter's Market": {
-      "downloads": 980,
+      "downloads": 983,
       "url": "https://modrinth.com/mod/hunters-market"
     },
+    "Miner's Market": {
+      "downloads": 1421,
+      "url": "https://modrinth.com/mod/miners-market"
+    },
     "Castle Shift": {
-      "downloads": 13312,
+      "downloads": 13425,
       "url": "https://modrinth.com/mod/castle-shift"
     },
-    "Farmer's Miracle": {
-      "downloads": 1825,
-      "url": "https://modrinth.com/mod/farmers-miracle"
+    "FancyIceCream": {
+      "downloads": 3397,
+      "url": "https://modrinth.com/mod/fancyicecream"
     },
     "Color Challenge": {
-      "downloads": 668,
+      "downloads": 709,
       "url": "https://modrinth.com/mod/color-challenge"
     },
     "Chrono Dawn": {
-      "downloads": 19249,
+      "downloads": 19335,
       "url": "https://modrinth.com/mod/chrono-dawn"
     },
-    "Just Block Shapes": {
-      "downloads": 3987,
-      "url": "https://modrinth.com/mod/just-block-shapes"
+    "Weathered Wells": {
+      "downloads": 1662,
+      "url": "https://modrinth.com/mod/weathered-wells"
+    },
+    "Farmer's Miracle": {
+      "downloads": 1830,
+      "url": "https://modrinth.com/mod/farmers-miracle"
+    },
+    "Beginner's Delight": {
+      "downloads": 28809,
+      "url": "https://modrinth.com/mod/beginners-delight"
+    },
+    "Just Coordinates": {
+      "downloads": 65807,
+      "url": "https://modrinth.com/mod/just-coordinates"
     }
   }
 }
