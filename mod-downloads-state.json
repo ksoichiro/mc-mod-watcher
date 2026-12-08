@@ -1,11 +1,11 @@
 {
   "curseforge": {
     "Just Brightness": {
-      "downloads": 4730,
+      "downloads": 4781,
       "url": "https://www.curseforge.com/minecraft/mc-mods/just-brightness"
     },
     "Color Challenge": {
-      "downloads": 613,
+      "downloads": 617,
       "url": "https://www.curseforge.com/minecraft/mc-mods/color-challenge"
     },
     "Miner's Market": {
@@ -13,15 +13,15 @@
       "url": "https://www.curseforge.com/minecraft/mc-mods/miners-market"
     },
     "Weathered Wells": {
-      "downloads": 3520,
+      "downloads": 3522,
       "url": "https://www.curseforge.com/minecraft/mc-mods/weathered-wells"
     },
     "Farmer's Miracle": {
-      "downloads": 2653,
+      "downloads": 2654,
       "url": "https://www.curseforge.com/minecraft/mc-mods/farmers-miracle"
     },
     "Just Block Shapes": {
-      "downloads": 8318,
+      "downloads": 8332,
       "url": "https://www.curseforge.com/minecraft/mc-mods/just-block-shapes"
     },
     "Hunter's Market": {
@@ -29,70 +29,70 @@
       "url": "https://www.curseforge.com/minecraft/mc-mods/hunters-market"
     },
     "Fancy Ice Cream": {
-      "downloads": 29256,
+      "downloads": 29272,
       "url": "https://www.curseforge.com/minecraft/mc-mods/fancy-ice-cream"
     },
     "Castle Shift": {
-      "downloads": 71577,
+      "downloads": 71769,
       "url": "https://www.curseforge.com/minecraft/mc-mods/castle-shift"
     },
     "Just Coordinates": {
-      "downloads": 97463,
+      "downloads": 97594,
       "url": "https://www.curseforge.com/minecraft/mc-mods/just-coordinates"
     },
     "Beginner's Delight": {
-      "downloads": 237599,
+      "downloads": 237790,
       "url": "https://www.curseforge.com/minecraft/mc-mods/beginners-delight"
     },
     "Chrono Dawn": {
-      "downloads": 486526,
+      "downloads": 489041,
       "url": "https://www.curseforge.com/minecraft/mc-mods/chrono-dawn"
     }
   },
   "modrinth": {
-    "Farmer's Miracle": {
-      "downloads": 1868,
-      "url": "https://modrinth.com/mod/farmers-miracle"
-    },
-    "Castle Shift": {
-      "downloads": 13489,
-      "url": "https://modrinth.com/mod/castle-shift"
-    },
-    "Hunter's Market": {
-      "downloads": 1024,
-      "url": "https://modrinth.com/mod/hunters-market"
-    },
-    "Chrono Dawn": {
-      "downloads": 19423,
-      "url": "https://modrinth.com/mod/chrono-dawn"
-    },
     "FancyIceCream": {
-      "downloads": 3413,
+      "downloads": 3476,
       "url": "https://modrinth.com/mod/fancyicecream"
     },
-    "Just Coordinates": {
-      "downloads": 66138,
-      "url": "https://modrinth.com/mod/just-coordinates"
-    },
-    "Weathered Wells": {
-      "downloads": 1671,
-      "url": "https://modrinth.com/mod/weathered-wells"
+    "Beginner's Delight": {
+      "downloads": 29223,
+      "url": "https://modrinth.com/mod/beginners-delight"
     },
     "Color Challenge": {
-      "downloads": 718,
+      "downloads": 758,
       "url": "https://modrinth.com/mod/color-challenge"
     },
     "Miner's Market": {
-      "downloads": 1462,
+      "downloads": 1480,
       "url": "https://modrinth.com/mod/miners-market"
     },
-    "Beginner's Delight": {
-      "downloads": 28976,
-      "url": "https://modrinth.com/mod/beginners-delight"
+    "Chrono Dawn": {
+      "downloads": 19483,
+      "url": "https://modrinth.com/mod/chrono-dawn"
+    },
+    "Just Coordinates": {
+      "downloads": 66400,
+      "url": "https://modrinth.com/mod/just-coordinates"
+    },
+    "Castle Shift": {
+      "downloads": 13543,
+      "url": "https://modrinth.com/mod/castle-shift"
+    },
+    "Hunter's Market": {
+      "downloads": 1034,
+      "url": "https://modrinth.com/mod/hunters-market"
+    },
+    "Weathered Wells": {
+      "downloads": 1695,
+      "url": "https://modrinth.com/mod/weathered-wells"
     },
     "Just Block Shapes": {
-      "downloads": 4081,
+      "downloads": 4131,
       "url": "https://modrinth.com/mod/just-block-shapes"
+    },
+    "Farmer's Miracle": {
+      "downloads": 1868,
+      "url": "https://modrinth.com/mod/farmers-miracle"
     }
   }
 }
