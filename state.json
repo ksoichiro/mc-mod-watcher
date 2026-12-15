@@ -1,8 +1,8 @@
 {
   "mc_release": "26.4",
-  "mc_snapshot": "26.4.1-rc-2",
+  "mc_snapshot": "26.4.1-rc-3",
   "fabric_has_release": true,
   "fabric_has_snapshot": true,
   "forge_latest_version": "26.4-67.0.5",
-  "neoforge_latest_version": "26.4.0.33-beta"
+  "neoforge_latest_version": "26.4.0.34-beta"
 }
