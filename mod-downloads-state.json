@@ -1,11 +1,11 @@
 {
   "curseforge": {
     "Just Brightness": {
-      "downloads": 5065,
+      "downloads": 5094,
       "url": "https://www.curseforge.com/minecraft/mc-mods/just-brightness"
     },
     "Color Challenge": {
-      "downloads": 661,
+      "downloads": 664,
       "url": "https://www.curseforge.com/minecraft/mc-mods/color-challenge"
     },
     "Miner's Market": {
@@ -17,11 +17,11 @@
       "url": "https://www.curseforge.com/minecraft/mc-mods/weathered-wells"
     },
     "Farmer's Miracle": {
-      "downloads": 2709,
+      "downloads": 2713,
       "url": "https://www.curseforge.com/minecraft/mc-mods/farmers-miracle"
     },
     "Just Block Shapes": {
-      "downloads": 8784,
+      "downloads": 8816,
       "url": "https://www.curseforge.com/minecraft/mc-mods/just-block-shapes"
     },
     "Hunter's Market": {
@@ -29,70 +29,70 @@
       "url": "https://www.curseforge.com/minecraft/mc-mods/hunters-market"
     },
     "Fancy Ice Cream": {
-      "downloads": 29532,
+      "downloads": 29560,
       "url": "https://www.curseforge.com/minecraft/mc-mods/fancy-ice-cream"
     },
     "Castle Shift": {
-      "downloads": 73122,
+      "downloads": 73251,
       "url": "https://www.curseforge.com/minecraft/mc-mods/castle-shift"
     },
     "Just Coordinates": {
-      "downloads": 101231,
+      "downloads": 101579,
       "url": "https://www.curseforge.com/minecraft/mc-mods/just-coordinates"
     },
     "Beginner's Delight": {
-      "downloads": 239229,
+      "downloads": 239403,
       "url": "https://www.curseforge.com/minecraft/mc-mods/beginners-delight"
     },
     "Chrono Dawn": {
-      "downloads": 506948,
+      "downloads": 508645,
       "url": "https://www.curseforge.com/minecraft/mc-mods/chrono-dawn"
     }
   },
   "modrinth": {
-    "Farmer's Miracle": {
-      "downloads": 1945,
-      "url": "https://modrinth.com/mod/farmers-miracle"
-    },
-    "Miner's Market": {
-      "downloads": 1602,
-      "url": "https://modrinth.com/mod/miners-market"
-    },
-    "Just Block Shapes": {
-      "downloads": 4465,
-      "url": "https://modrinth.com/mod/just-block-shapes"
-    },
-    "Just Coordinates": {
-      "downloads": 70472,
-      "url": "https://modrinth.com/mod/just-coordinates"
-    },
-    "Castle Shift": {
-      "downloads": 14050,
-      "url": "https://modrinth.com/mod/castle-shift"
-    },
     "FancyIceCream": {
-      "downloads": 3669,
+      "downloads": 3905,
       "url": "https://modrinth.com/mod/fancyicecream"
     },
-    "Weathered Wells": {
-      "downloads": 1764,
-      "url": "https://modrinth.com/mod/weathered-wells"
+    "Just Block Shapes": {
+      "downloads": 4769,
+      "url": "https://modrinth.com/mod/just-block-shapes"
     },
-    "Color Challenge": {
-      "downloads": 817,
-      "url": "https://modrinth.com/mod/color-challenge"
+    "Castle Shift": {
+      "downloads": 14170,
+      "url": "https://modrinth.com/mod/castle-shift"
+    },
+    "Beginner's Delight": {
+      "downloads": 31231,
+      "url": "https://modrinth.com/mod/beginners-delight"
+    },
+    "Miner's Market": {
+      "downloads": 1711,
+      "url": "https://modrinth.com/mod/miners-market"
     },
     "Chrono Dawn": {
-      "downloads": 20088,
+      "downloads": 20508,
       "url": "https://modrinth.com/mod/chrono-dawn"
     },
     "Hunter's Market": {
-      "downloads": 1126,
+      "downloads": 1178,
       "url": "https://modrinth.com/mod/hunters-market"
     },
-    "Beginner's Delight": {
-      "downloads": 30784,
-      "url": "https://modrinth.com/mod/beginners-delight"
+    "Color Challenge": {
+      "downloads": 873,
+      "url": "https://modrinth.com/mod/color-challenge"
+    },
+    "Just Coordinates": {
+      "downloads": 71454,
+      "url": "https://modrinth.com/mod/just-coordinates"
+    },
+    "Weathered Wells": {
+      "downloads": 1793,
+      "url": "https://modrinth.com/mod/weathered-wells"
+    },
+    "Farmer's Miracle": {
+      "downloads": 1989,
+      "url": "https://modrinth.com/mod/farmers-miracle"
     }
   }
 }
