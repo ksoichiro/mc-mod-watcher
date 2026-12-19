@@ -1,94 +1,94 @@
 {
   "curseforge": {
     "Just Brightness": {
-      "downloads": 5129,
+      "downloads": 5172,
       "url": "https://www.curseforge.com/minecraft/mc-mods/just-brightness"
     },
     "Color Challenge": {
-      "downloads": 668,
+      "downloads": 678,
       "url": "https://www.curseforge.com/minecraft/mc-mods/color-challenge"
     },
     "Miner's Market": {
-      "downloads": 1959,
+      "downloads": 1960,
       "url": "https://www.curseforge.com/minecraft/mc-mods/miners-market"
     },
     "Weathered Wells": {
-      "downloads": 3580,
+      "downloads": 3584,
       "url": "https://www.curseforge.com/minecraft/mc-mods/weathered-wells"
     },
     "Farmer's Miracle": {
-      "downloads": 2715,
+      "downloads": 2717,
       "url": "https://www.curseforge.com/minecraft/mc-mods/farmers-miracle"
     },
     "Just Block Shapes": {
-      "downloads": 8843,
+      "downloads": 8872,
       "url": "https://www.curseforge.com/minecraft/mc-mods/just-block-shapes"
     },
     "Hunter's Market": {
-      "downloads": 1560,
+      "downloads": 1561,
       "url": "https://www.curseforge.com/minecraft/mc-mods/hunters-market"
     },
     "Fancy Ice Cream": {
-      "downloads": 29741,
+      "downloads": 29875,
       "url": "https://www.curseforge.com/minecraft/mc-mods/fancy-ice-cream"
     },
     "Castle Shift": {
-      "downloads": 73389,
+      "downloads": 73605,
       "url": "https://www.curseforge.com/minecraft/mc-mods/castle-shift"
     },
     "Just Coordinates": {
-      "downloads": 101937,
+      "downloads": 102292,
       "url": "https://www.curseforge.com/minecraft/mc-mods/just-coordinates"
     },
     "Beginner's Delight": {
-      "downloads": 239538,
+      "downloads": 239709,
       "url": "https://www.curseforge.com/minecraft/mc-mods/beginners-delight"
     },
     "Chrono Dawn": {
-      "downloads": 510558,
+      "downloads": 513283,
       "url": "https://www.curseforge.com/minecraft/mc-mods/chrono-dawn"
     }
   },
   "modrinth": {
-    "Miner's Market": {
-      "downloads": 1717,
-      "url": "https://modrinth.com/mod/miners-market"
+    "FancyIceCream": {
+      "downloads": 3986,
+      "url": "https://modrinth.com/mod/fancyicecream"
+    },
+    "Chrono Dawn": {
+      "downloads": 20674,
+      "url": "https://modrinth.com/mod/chrono-dawn"
+    },
+    "Color Challenge": {
+      "downloads": 894,
+      "url": "https://modrinth.com/mod/color-challenge"
+    },
+    "Beginner's Delight": {
+      "downloads": 31624,
+      "url": "https://modrinth.com/mod/beginners-delight"
     },
     "Farmer's Miracle": {
-      "downloads": 1999,
+      "downloads": 2001,
       "url": "https://modrinth.com/mod/farmers-miracle"
     },
+    "Miner's Market": {
+      "downloads": 1718,
+      "url": "https://modrinth.com/mod/miners-market"
+    },
+    "Castle Shift": {
+      "downloads": 14300,
+      "url": "https://modrinth.com/mod/castle-shift"
+    },
+    "Just Coordinates": {
+      "downloads": 72258,
+      "url": "https://modrinth.com/mod/just-coordinates"
+    },
     "Weathered Wells": {
-      "downloads": 1794,
+      "downloads": 1796,
       "url": "https://modrinth.com/mod/weathered-wells"
     },
     "Just Block Shapes": {
-      "downloads": 4819,
+      "downloads": 4839,
       "url": "https://modrinth.com/mod/just-block-shapes"
-    },
-    "FancyIceCream": {
-      "downloads": 3954,
-      "url": "https://modrinth.com/mod/fancyicecream"
-    },
-    "Castle Shift": {
-      "downloads": 14241,
-      "url": "https://modrinth.com/mod/castle-shift"
-    },
-    "Color Challenge": {
-      "downloads": 882,
-      "url": "https://modrinth.com/mod/color-challenge"
-    },
-    "Just Coordinates": {
-      "downloads": 71823,
-      "url": "https://modrinth.com/mod/just-coordinates"
-    },
-    "Chrono Dawn": {
-      "downloads": 20591,
-      "url": "https://modrinth.com/mod/chrono-dawn"
-    },
-    "Beginner's Delight": {
-      "downloads": 31407,
-      "url": "https://modrinth.com/mod/beginners-delight"
     },
     "Hunter's Market": {
       "downloads": 1179,
